@@ -1,4 +1,3 @@
-# Main Character
 
 ## Attributes:  
 Power (Health Points)  
