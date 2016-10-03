@@ -13,6 +13,7 @@ Charge Distance
 ## Methods/Actions:  
 Movement  
 -scripting  
+Health Modification  
 Aggro Scripting  
 Charge Attack  
 Target Acquisition  
