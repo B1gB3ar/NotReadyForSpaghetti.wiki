@@ -8,6 +8,7 @@ Optimum Shooting Range
 ## Methods/Action:  
 Movement  
 -behavior/scripting  
+Health Modification  
 Target Acquisition  
 Shooting Mechanic (cone range of fire thingy)  
 Jumping mechanic (also shooting mechanic)  
